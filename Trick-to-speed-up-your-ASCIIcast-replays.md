@@ -13,11 +13,13 @@ The gist of it is this:
 Voila!, your newly recorded *"speedy.cast"* will replay now super-fast, with a maximum wait time of 0.1 seconds.
 
 **NOTE** for versions of asciinema < v2.0.0, replace `-i` option with `-w`. See this [commit](https://github.com/asciinema/asciinema/commit/ac58f27a2e758bf4cd3c5eb3d11a343b27b95dbc).
----
 
-Of course, since I can apply the *`"-i 0.x"`* parameter already in all my *future recordings*, I can speed up the default replay time for them already. But what about my existing old recordings, which do replay too slowly by default? Well, this trick now allows me to generate "speedy" versions for all of them....
+**Second idea**
 
-**Another idea**
+Of course, since I can apply the *`"-i 0.x"`* parameter already in all my *future recordings* (using `asciinema rec -i 0.x`), I can speed up the default replay time for them already. But what about my existing old recordings, which do replay too slowly by default? Well, this trick now allows me to generate "speedy" versions for all of them....
+
+**Third idea**
+
 It turns out that the time limit is specified in `*.cast` file. Note the `idle_time_limit` below. I modified it and voila!
 
 ```sh
