@@ -1,1 +1,2 @@
-[Getting Started Guide](https://github.com/asciinema/asciinema/wiki/Getting-Started-Guide)
+If you're new to asciinema then it's highly recommended to read our
+[Getting Started Guide](https://github.com/asciinema/asciinema/wiki/Getting-Started-Guide). It gives an overview of asciinema's main features and most common use cases.
