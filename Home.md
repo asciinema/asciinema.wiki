@@ -1,1 +1,1 @@
-Getting Started Guide
+[Getting Started Guide](https://github.com/asciinema/asciinema/wiki/Getting-Started-Guide)
